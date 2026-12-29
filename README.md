@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hey there, I'm RaymondMacias095
 
-<!--
-**RaymondMacias095/RaymondMacias095** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI engineer · Building with Python and TypeScript
 
-Here are some ideas to get you started:
+I'm a AI engineer. First, solve the problem. Then write the code. Writing from Curitiba.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Beyond code
+
+- Loves rock climbing and comics
+- Always up for a good book recommendation
+
+## Languages
+
+- Learning Polish
+
+## Things I build with
+
+- Python, Go & Rust, Rust & Linux, Go & PostgreSQL, Lua, Python, Kotlin & Android, TypeScript
+
+_Always happy to talk shop._
